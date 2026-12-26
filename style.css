@@ -1,0 +1,54 @@
+body {
+  background-color: rgb(197, 194, 194);
+}
+
+/* keeps Bootstrap's row margins from adding a horizontal scroll */
+main > .row {
+  --bs-gutter-x: 1rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: rgb(153, 67, 234);
+  color: white;
+  font-size: 1.5rem;
+}
+
+.details-form {
+  width: 100%;
+  max-width: 30rem;
+}
+
+.btn-purple {
+  --bs-btn-color: white;
+  --bs-btn-bg: rgb(153, 67, 234);
+  --bs-btn-hover-color: white;
+  --bs-btn-hover-bg: rgb(185, 127, 239);
+  --bs-btn-active-color: white;
+  --bs-btn-active-bg: rgb(130, 50, 205);
+}
+
+.roman {
+  list-style-type: lower-roman;
+}
+
+/* CSS box model: margin outside the border, padding inside it */
+.box {
+  display: flex;
+  flex-direction: row;
+  width: 40%;
+  min-width: 12rem;
+  height: 20rem;
+  margin: 3rem auto;
+  padding: 3rem;
+  border: 1px solid black;
+  text-align: left;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+}
